@@ -1,0 +1,1 @@
+{"name": "Орлята России · Фоторедактор", "short_name": "Орлята", "id": "./", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#f3f1f8", "theme_color": "#6854a5", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
